@@ -1,4 +1,3 @@
-# RegMyUDID API documentation
 ## Before your start:
 
 1. Register on [http://regmyudid.com](http://regmyudid.com) as Reseller.
