@@ -1,0 +1,68 @@
+# RegMyUDID API documentation
+## Before your start:
+
+1. Register on [http://regmyudid.com](http://regmyudid.com) as Reseller.
+2. Top-up your account balance.
+3. Remember your **client ID** and define your **API password**.
+
+## Overall:
+
+All API calls handled by [http://regmyudid.com/API/v1/](http://regmyudid.com/API/v1/)
+
+API responses in [JSON](http://en.wikipedia.org/wiki/JSON).
+
+Responses are JSON-encoded objects/arrays, containing the following required fields:
+
+* **error** - Text message describing error. It is empty string if there is no errors.
+* **auth** - Boolean. Authenticated you or not.
+* **data** - json-encoded object/array of response data for your request.
+
+You need to be authenticated by your client ID and API password to preform any actions with API.
+
+### Authentication process 
+
+Add the following required fields to your request:
+* **client_id** - your client ID.
+* **api_password** - your API password.
+
+Example: [http://regmyudid.com/API/v1/?client_id=0&api_password=test](http://regmyudid.com/API/v1/?client_id=0&api_password=test)
+
+You must to keep this fields in every request you made.
+
+### Retrieving status of UDID or email
+
+Add the following additional fields to your request:
+
+* **mode** = "**status**", without quotes.
+* **udid** = UDID or EMAIL of customer you need to check.
+
+Example response:
+`{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","queue_no":0}]}`
+
+All fields is self-explainable.
+
+### Registering UDID
+
+Add the following additional fields to your request:
+
+* **mode** = "**register**", without quotes.
+* **udid** = UDID of device.
+* **email** = EMAIL of customer.
+* **type** = "**REG**" or "**CERT**" for normal or advanced registration.
+* **transaction_id** = Transaction ID of invoice in your payment system. It must to be unique.
+
+Example response:
+
+`{"error":"","auth":true,"data":{"success":true,"message":"UDID scheduled for registering"}}`
+
+### Retrieving reseller statistics
+
+Add the following additional fields to your request:
+
+* **mode** = "**statistics**", without quotes.
+
+Example response:
+
+`{"error":false,"auth":true,"data":{"certs":{"ok":"3","pending":"0","failed":"0","free":"unlimited"},"regs":{"ok":"0","pending":"0","failed":"0","free":"unlimited"}}}`
+
+All fields are self-explainable.
