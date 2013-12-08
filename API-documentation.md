@@ -26,7 +26,7 @@ Add the following required fields to your request:
 
 Example: [http://regmyudid.com/API/v1/?client_id=0&api_password=test](http://regmyudid.com/API/v1/?client_id=0&api_password=test)
 
-You must to keep this fields in every request you made.
+You must to keep this fields in every request you make.
 
 ### Retrieving status of UDID or email
 
