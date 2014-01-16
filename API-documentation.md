@@ -1,5 +1,6 @@
 Versions:
 > 1.0: 15.12.2013 - Initial release.
+
 > 1.1: 16.01.2014 - Parameter "added" in UDID lookup to handle annual registrations.
 
 ## Before your start:
