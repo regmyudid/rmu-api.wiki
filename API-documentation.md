@@ -3,6 +3,8 @@ Versions:
 
 > 1.1: 16.01.2014 - Parameter "added" in UDID lookup to handle annual registrations.
 
+> 1.11: 24.01.2014 - Added additional parameters to status lookup
+
 ## Before your start:
 
 1. Register on [http://regmyudid.com](http://regmyudid.com) as Reseller.
@@ -40,9 +42,11 @@ Add the following additional fields to your request:
 * **mode** = "**status**", without quotes.
 * **udid** = UDID or EMAIL of customer you need to check.
 * **added** = Unix timestamp of UDID registration (optional).
+* **transaction_id** = Your transaction ID.
+* **status** = UDID status. Can be "ok", "failed" or "registering"
 
 Example response:
-`{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","queue_no":0}]}`
+`{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","transaction_id":"TXID","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","queue_no":0}]}`
 
 All fields is self-explainable.
 
