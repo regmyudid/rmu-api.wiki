@@ -5,6 +5,8 @@ Versions:
 
 > 1.11: 24.01.2014 - Added additional parameters to status lookup
 
+> 1.12: 11.03.2014 - Removed "from_failed" re-registration transaction prefix
+
 ## Before your start:
 
 1. Register on [http://regmyudid.com](http://regmyudid.com) as Reseller.
@@ -47,7 +49,7 @@ Add the following additional fields to your request:
 
 Note for Transaction ID handling:
 
-If PREVIOUS UDID was registered with failed status, the same UDID submitted with the same transaction ID will be registered with transaction ID with prefix "**from_failed_**".
+If PREVIOUS UDID was registered with failed status, the same UDID submitted with the same transaction ID will delete failed UDID and will be scheduled to be registered in the end of registration queue.
 
 For example: If transaction id was "12345" and status was "failed", the next attempt of registration of this UDID will have transaction id = "from_failed_12345"
 
