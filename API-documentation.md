@@ -7,15 +7,17 @@ Versions:
 
 > 1.12: 11.03.2014 - Removed "from_failed" re-registration transaction prefix
 
+> 1.13: 25.04.2014 - Added "start" and "limit" parameters to "status" 
+
 ## Before your start:
 
-1. Register on [http://regmyudid.com](http://regmyudid.com) as Reseller.
+1. Register on [https://reseller.regmyudid.com](https://reseller.regmyudid.com) as Reseller.
 2. Top-up your account balance.
 3. Remember your **client ID** and define your **API password**.
 
 ## Overall:
 
-All API calls handled by [http://regmyudid.com/API/v1/](http://regmyudid.com/API/v1/)
+All API calls handled by [https://regmyudid.com/API/v1/](https://regmyudid.com/API/v1/)
 
 API responses in [JSON](http://en.wikipedia.org/wiki/JSON).
 
@@ -33,7 +35,7 @@ Add the following required fields to your request:
 * **client_id** - your client ID.
 * **api_password** - your API password.
 
-Example: [http://regmyudid.com/API/v1/?client_id=0&api_password=test](http://regmyudid.com/API/v1/?client_id=0&api_password=test)
+Example: [https://regmyudid.com/API/v1/?client_id=0&api_password=test](https://regmyudid.com/API/v1/?client_id=0&api_password=test)
 
 You must to keep this fields in every request you make.
 
@@ -44,6 +46,8 @@ Add the following additional fields to your request:
 * **mode** = "**status**", without quotes.
 * **udid** = UDID or EMAIL of customer you need to check.
 * **added** = Unix timestamp of UDID registration (optional).
+* **start** = A record to start from (default 0, optional).
+* **limit** = A limit of UDIDs to be shown (default 10, optional).
 * **transaction_id** = Your transaction ID.
 * **status** = UDID status. Can be "**ok**", "**failed**" or "**registering**"
 
