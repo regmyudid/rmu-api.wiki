@@ -55,8 +55,6 @@ Note for Transaction ID handling:
 
 If PREVIOUS UDID was registered with failed status, the same UDID submitted with the same transaction ID will delete failed UDID and will be scheduled to be registered in the end of registration queue.
 
-For example: If transaction id was "12345" and status was "failed", the next attempt of registration of this UDID will have transaction id = "from_failed_12345"
-
 Example response:
 `{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","transaction_id":"TXID","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","queue_no":0}]}`
 
