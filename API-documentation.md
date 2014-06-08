@@ -9,6 +9,8 @@ Versions:
 
 > 1.13: 25.04.2014 - Added "start" and "limit" parameters to "status" 
 
+> 1.14: 08.06.2014 - Added "registered_at" prop to UDID status results
+
 ## Before your start:
 
 1. Register on [https://reseller.regmyudid.com](https://reseller.regmyudid.com) as Reseller.
@@ -45,7 +47,7 @@ Add the following additional fields to your request:
 
 * **mode** = "**status**", without quotes.
 * **udid** = UDID or EMAIL of customer you need to check.
-* **added** = Unix timestamp of UDID registration (optional).
+* **added** = Unix timestamp of UDID arrival to system (optional).
 * **start** = A record to start from (default 0, optional).
 * **limit** = A limit of UDIDs to be shown (default 10, optional).
 * **transaction_id** = Your transaction ID.
@@ -56,7 +58,7 @@ Note for Transaction ID handling:
 If PREVIOUS UDID was registered with failed status, the same UDID submitted with the same transaction ID will delete failed UDID and will be scheduled to be registered in the end of registration queue.
 
 Example response:
-`{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","transaction_id":"TXID","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","queue_no":0}]}`
+`{"error":false,"auth":true,"data":[{"type":"CERT","udid":"UDID HERE","email":"EMAIL HERE","status":"ok","transaction_id":"TXID","cert":{"name":"iPhone Developer: Laura Kilgallon (4V5F7EEE3H)","location":"certs\/104RegMyUDiD.p12"},"provision":{"name":"RMURU.mobileprovision","location":"provisions\/104RMURU.mobileprovision"},"added":"1380297045","registered_at":"0","queue_no":0}]}`
 
 All fields is self-explainable.
 
