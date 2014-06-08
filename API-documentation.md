@@ -9,7 +9,7 @@ Versions:
 
 > 1.13: 25.04.2014 - Added "start" and "limit" parameters to "status" 
 
-> 1.14: 08.06.2014 - Added "registered_at" prop to UDID status results
+> 1.15: 08.06.2014 - Added "registered_at" prop to UDID status results. Added "delete_key" parameters to "status"
 
 ## Before your start:
 
@@ -51,6 +51,7 @@ Add the following additional fields to your request:
 * **start** = A record to start from (default 0, optional).
 * **limit** = A limit of UDIDs to be shown (default 10, optional).
 * **transaction_id** = Your transaction ID.
+* **delete_key** = An unique identifier that can be used for UDID removal from database (removal is not implemented yet).
 * **status** = UDID status. Can be "**ok**", "**failed**" or "**registering**"
 
 Note for Transaction ID handling:
