@@ -49,10 +49,10 @@ Add the following additional fields to your request:
 
 * **mode** = "**status**", without quotes.
 * **udid** = UDID of customer you need to check.
-
-Note for Transaction ID handling:
-
-If PREVIOUS UDID was registered with failed status, the same UDID submitted to the system will schedule registration again.
+* **added** = Unix timestamp of UDID arrival to system (optional).
+* **start** = A record to start from (default 0, optional).
+* **limit** = A limit of UDIDs to be shown (default 10, optional).
+* **transaction_id** = Your transaction ID.
 
 Example response:
 `{"error":false,"auth":true,"data":[{"error":"Expired registration","udid":"xx","status":"ok","type":"CERT","email":"xxx@icloud.com","transaction_id":"54774234","delete_key":"xxx","queue_no":null,"added":"Wed, 17 Sep 2014 01:02:18 +0000","paid":"Wed, 17 Sep 2014 00:57:18 +0000","registered_at":"Wed, 17 Sep 2014 01:02:18 +0000","certificate":"https:\/\/secure.regmyudid.ru\/download.php?dt=lYDs1lKkq8g9clEbDOkPTms16EMqb4gsAbobukYe1iPC52xkLOxK0xXTve%x%2BZTZL3MBQpfqBFD80QX0nfow%2BbhSDJZ2h7iqsutZ0i9JOZHeg2j4IMhOKhg","mobileprovision":"https:\/\/secure.regmyudid.ru\/download.php?dt=e8cvShmHbiEcNqu%2BY8Fd0%2Bq7ScWMnVfIzSWm0K49%2B8bjT6ADo9xxqnSX%xx%2B6QFtViuvqk5O4k2lB7vovJ7BQb3dmM%2BoKr282UvnFUtxtwW6gowIyWZ","p12":"https:\/\/secure.regmyudid.ru\/download.php?dt=xxx%2FKOMUV8FqQcBFNcTPqjA%3D"}]}`
