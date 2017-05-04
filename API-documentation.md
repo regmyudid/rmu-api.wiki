@@ -13,6 +13,8 @@ Versions:
 
 > 2.0: 26.04.2016 - Second version.
 
+> 2.01: 04.05.2016 - Change of API endpoint.
+
 ## Before your start:
 
 1. Register on [https://partners.regmyudid.cc](https://partners.regmyudid.cc) as a Partner.
@@ -21,7 +23,7 @@ Versions:
 
 ## Overall:
 
-All API calls handled by [https://secure.regmyudid.ru/API/v2.0/](https://secure.regmyudid.ru/API/v2.0/)
+All API calls handled by [https://secure.regmyudid.cc/API/v2.0/](https://secure.regmyudid.cc/API/v2.0/)
 
 API responses in [JSON](http://en.wikipedia.org/wiki/JSON).
 
